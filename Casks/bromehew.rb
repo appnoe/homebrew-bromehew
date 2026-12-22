@@ -1,6 +1,6 @@
 cask "bromehew" do
-  version "2.5.1"
-  sha256 "f1d2aace065ab116773c9bd4d57c7fb06b67280db7a4f55e4b6eb97190afb3d8"
+  version "2.5.2"
+  sha256 "b8c7acd3f25cc5efb94a7faac957f4207b9e7ce437e898375d2948b9eda727ed"
 
   url "https://github.com/appnoe/homebrew-bromehew/releases/download/v#{version}/Bromehew-#{version}.dmg"
   name "Bromehew"

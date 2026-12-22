@@ -3,6 +3,23 @@
     <channel>
         <title>Bromehew</title>
         <item>
+            <title>2.5.2</title>
+            <pubDate>Tue, 22 Dec 2026 19:09:44 +0100</pubDate>
+            <link>https://github.com/appnoe/homebrew-bromehew</link>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>2.5.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>The menu bar app no longer freezes when Homebrew is missing, and no longer repeats a failed update check without a pause, for example while offline. It tries again after 15 minutes.</li>
+<li>Waking the Mac or changing a setting no longer interrupts an automatic update or an update check that is running.</li>
+<li>Cancelling a task now also stops a <code>brew</code> that does not react at first, and the next task waits until it has ended.</li>
+<li>The menu bar app notices when Homebrew is installed or another <code>brew</code> is chosen, without being restarted.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/appnoe/homebrew-bromehew/releases/download/v2.5.2/Bromehew-2.5.2.dmg" length="4673123" type="application/octet-stream" sparkle:edSignature="4yQbG+Im1Ds8pV3Xx4nvmD567V/guU4JA1davCpacwqvEVBohinnHfqCPnOWIN8kfgrhjW73Eto3liICHws0Bg=="/>
+        </item>
+        <item>
             <title>2.5.1</title>
             <pubDate>Wed, 04 Nov 2026 14:11:53 +0100</pubDate>
             <link>https://github.com/appnoe/homebrew-bromehew</link>
@@ -29,20 +46,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/appnoe/homebrew-bromehew/releases/download/v2.5.0/Bromehew-2.5.0.dmg" length="4646126" type="application/octet-stream" sparkle:edSignature="EFntIQ6QTyUJVUC54fbSlo8I9H1Gkgu6F7ZgZ0gT4pcwaq4hwQh9HJMEliapPJ5odKgUUkw7Tbf/0IvJWzObDA=="/>
-        </item>
-        <item>
-            <title>2.4.0</title>
-            <pubDate>Mon, 02 Nov 2026 11:21:12 +0100</pubDate>
-            <link>https://github.com/appnoe/homebrew-bromehew</link>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Added</h3>
-<ul>
-<li>Automatic updates: Bromehew can install Homebrew updates once a day in the background (Settings › General). The menu bar app runs them; pinned packages, apps that update themselves and apps that are open are left alone, no password is ever asked for, and a notification reports anything that needs you. The log is in <code>~/Library/Logs/Bromehew</code>. After updating, Bromehew asks once whether to turn them on; they are off until then.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/appnoe/homebrew-bromehew/releases/download/v2.4.0/Bromehew-2.4.0.dmg" length="4634180" type="application/octet-stream" sparkle:edSignature="TNjIpU5n3GCA9UzRVRkzxoTmb0Op7fmn31pHPAZZ4iPq6INoBnXKcbiELArSejsL1W6120qcDDK6UNAYp3h0Cg=="/>
         </item>
     </channel>
 </rss>
